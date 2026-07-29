@@ -87,7 +87,7 @@ Durante o desenvolvimento serão aplicados diversos conceitos, entre eles:
 
 ---
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 - Java
 - JDBC
